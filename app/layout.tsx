@@ -1,0 +1,73 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { site } from "@/lib/site";
+import "./globals.css";
+
+export const metadata: Metadata = {
+  title: `${site.extensionName} — ${site.tagline}`,
+  description: site.description,
+  icons: {
+    icon: [
+      {
+        url:
+          "data:image/svg+xml," +
+          encodeURIComponent(
+            `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#12a389"/><text x="16" y="22" font-size="18" text-anchor="middle" fill="white">🔔</text></svg>`
+          ),
+      },
+    ],
+  },
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body>
+        <header className="site-header">
+          <div className="container">
+            <Link href="/" className="brand">
+              <span className="brand-logo">🔔</span>
+              {site.extensionName}
+            </Link>
+            <nav className="nav">
+              <Link href="/#features" data-hide-mobile>
+                Features
+              </Link>
+              <Link href="/#how" data-hide-mobile>
+                How it works
+              </Link>
+              <Link href="/privacy">Privacy</Link>
+            </nav>
+          </div>
+        </header>
+
+        <main>{children}</main>
+
+        <footer className="site-footer">
+          <div className="container footer-inner">
+            <div>
+              <Link href="/" className="brand" style={{ fontSize: 16 }}>
+                <span className="brand-logo" style={{ width: 28, height: 28 }}>
+                  🔔
+                </span>
+                {site.extensionName}
+              </Link>
+            </div>
+            <div className="footer-links">
+              <Link href="/#features">Features</Link>
+              <Link href="/privacy">Privacy Policy</Link>
+              <a href={`mailto:${site.email}`}>Contact</a>
+            </div>
+            <div className="footer-copy">
+              © {new Date().getFullYear()} {site.developer}
+            </div>
+          </div>
+        </footer>
+      </body>
+    </html>
+  );
+}
