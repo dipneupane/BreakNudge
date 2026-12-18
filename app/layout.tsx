@@ -42,7 +42,14 @@ export default function RootLayout({
               <Link href="/#how" data-hide-mobile>
                 How it works
               </Link>
-              <Link href="/privacy">Privacy</Link>
+              <a
+                className="btn btn-primary btn-sm"
+                href={site.chromeStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Add to Chrome
+              </a>
             </nav>
           </div>
         </header>

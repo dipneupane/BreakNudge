@@ -26,8 +26,7 @@ BreakNudge is a Manifest V3 Chrome extension that reminds developers and desk wo
 drink water and focus with a built-in Pomodoro timer. Its timers **pause when you step away**, so it never nudges an
 empty chair, and it keeps everything in your browser: no accounts, no analytics, no network calls.
 
-> **Chrome Web Store:** coming soon. Once the listing is live, the site's hero button switches to **Add to Chrome**
-> automatically (see [`chromeStoreUrl`](#editing-content)).
+> **Get the extension:** [**Add BreakNudge to Chrome**](https://chromewebstore.google.com/detail/jaedbiehneehklnpdbpclmkngdgiomfc) from the Chrome Web Store.
 
 This repository is only the website. It doesn't contain the extension's source code.
 
@@ -84,13 +83,13 @@ next.config.mjs        # static export + trailing-slash config
 Almost everything you'd want to change lives in **[`lib/site.ts`](lib/site.ts)**, so you rarely need to touch the
 pages.
 
-| Field                                     | Used for                                                                    |
-| ----------------------------------------- | --------------------------------------------------------------------------- |
-| `extensionName`, `tagline`, `description` | Page titles, metadata and hero copy                                         |
-| `developer`, `email`, `website`           | Footer, contact links and the privacy policy                                |
-| `chromeStoreUrl`                          | Leave empty until published; then the hero button becomes **Add to Chrome** |
-| `privacyLastUpdated`                      | The "Last updated" date at the top of the privacy policy                    |
-| `features[]`                              | The feature cards on the landing page (`icon`, `title`, `description`)      |
+| Field                                     | Used for                                                               |
+| ----------------------------------------- | ---------------------------------------------------------------------- |
+| `extensionName`, `tagline`, `description` | Page titles, metadata and hero copy                                    |
+| `developer`, `email`, `website`           | Footer, contact links and the privacy policy                           |
+| `chromeStoreUrl`                          | The Web Store listing every **Add to Chrome** button links to          |
+| `privacyLastUpdated`                      | The "Last updated" date at the top of the privacy policy               |
+| `features[]`                              | The feature cards on the landing page (`icon`, `title`, `description`) |
 
 The privacy policy text itself is in [`app/privacy/page.tsx`](app/privacy/page.tsx). When you change it, update
 `privacyLastUpdated` too.
@@ -109,7 +108,7 @@ dashboard.
 
 ## Publishing checklist
 
-- [ ] Set `chromeStoreUrl` in `lib/site.ts` to the Web Store listing URL
+- [x] Set `chromeStoreUrl` in `lib/site.ts` to the Web Store listing URL
 - [ ] Make sure `website` in `lib/site.ts` matches the deployed domain
 - [ ] Confirm the feature cards match what the released extension does
 - [ ] Re-check the privacy policy against the extension's permissions, and bump `privacyLastUpdated`
