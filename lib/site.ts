@@ -5,7 +5,8 @@ export const site = {
   tagline: "Gentle nudges for a healthier workday.",
   description:
     "BreakNudge is a Chrome extension that reminds developers and desk workers to take breaks, rest their eyes, stretch, drink water, and stay focused with a built-in Pomodoro timer.",
-  developer: "LoopStack",
+  developer: "Dipendra Neupane",
+  developerUrl: "https://www.linkedin.com/in/dipneupane/",
   email: "neupanedip3@gmail.com",
   website: "https://breaknudge.vercel.app",
   // Chrome Web Store listing — every "Add to Chrome" button links here.

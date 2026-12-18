@@ -215,7 +215,10 @@ export default function PrivacyPage() {
             <strong>Extension:</strong> {site.extensionName}
           </p>
           <p>
-            <strong>Developer:</strong> {site.developer}
+            <strong>Developer:</strong>{" "}
+            <a href={site.developerUrl} target="_blank" rel="noopener noreferrer">
+              {site.developer}
+            </a>
           </p>
           {site.website ? (
             <p>

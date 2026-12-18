@@ -72,7 +72,10 @@ export default function RootLayout({
               <a href={`mailto:${site.email}`}>Contact</a>
             </div>
             <div className="footer-copy">
-              © {new Date().getFullYear()} {site.developer}
+              © {new Date().getFullYear()}{" "}
+              <a href={site.developerUrl} target="_blank" rel="noopener noreferrer">
+                {site.developer}
+              </a>
             </div>
           </div>
         </footer>
