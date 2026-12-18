@@ -6,14 +6,14 @@
 
 **The landing page and privacy policy for [BreakNudge](#about-breaknudge), an idle-aware break-reminder Chrome extension.**
 
-[![Live site](https://img.shields.io/badge/live-break--nudge--website.vercel.app-000?logo=vercel)](https://break-nudge-website.vercel.app)
+[![Live site](https://img.shields.io/badge/live-breaknudge.vercel.app-000?logo=vercel)](https://breaknudge.vercel.app)
 ![Next.js 16](https://img.shields.io/badge/Next.js-16-000?logo=nextdotjs)
 ![React 19](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=fff)
 ![Static export](https://img.shields.io/badge/output-static%20HTML-success)
 
-[Live site](https://break-nudge-website.vercel.app) ·
-[Privacy policy](https://break-nudge-website.vercel.app/privacy/) ·
+[Live site](https://breaknudge.vercel.app) ·
+[Privacy policy](https://breaknudge.vercel.app/privacy/) ·
 [Quick start](#quick-start) · [Editing content](#editing-content) · [Deploy](#deploy)
 
 </div>
