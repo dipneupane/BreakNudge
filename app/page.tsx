@@ -12,9 +12,8 @@ export default function HomePage() {
             Gentle nudges for a <span className="grad">healthier workday</span>.
           </h1>
           <p className="lead">
-            {site.extensionName} reminds you to drink water, fix your posture,
-            move, rest your eyes, and stay focused with a built-in Pomodoro
-            timer — all from a lightweight Chrome extension that respects your
+            {site.extensionName} reminds you to rest your eyes, stretch, drink
+            water, and stay focused with a built-in Pomodoro timer — all from a lightweight Chrome extension that respects your
             privacy.
           </p>
           <div className="hero-actions">
@@ -87,8 +86,8 @@ export default function HomePage() {
               <div className="num">2</div>
               <h3>Choose your reminders</h3>
               <p>
-                Enable water, posture, movement, eye-rest, or Pomodoro
-                reminders and pick the intervals that fit your day.
+                Turn on eye-rest and stretch, water, or Pomodoro reminders and
+                pick the intervals and working hours that fit your day.
               </p>
             </div>
             <div className="step">
