@@ -8,8 +8,9 @@ export const site = {
   developer: "LoopStack",
   email: "neupanedip3@gmail.com",
   website: "https://break-nudge-website.vercel.app",
-  // Chrome Web Store listing URL — update once the extension is published.
-  chromeStoreUrl: "",
+  // Chrome Web Store listing — every "Add to Chrome" button links here.
+  chromeStoreUrl:
+    "https://chromewebstore.google.com/detail/jaedbiehneehklnpdbpclmkngdgiomfc",
   privacyLastUpdated: "September 16, 2026",
 } as const;
 
