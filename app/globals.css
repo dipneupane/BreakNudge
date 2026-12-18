@@ -1,33 +1,36 @@
 :root {
+  /* Palette matches the extension's design tokens (BreakNudgeExtension/src/assets/css/tokens.css). */
   --bg: #ffffff;
-  --bg-soft: #f4f7f6;
+  --bg-soft: #f8fafc;
   --bg-card: #ffffff;
-  --border: #e3e9e7;
-  --text: #16211d;
-  --text-soft: #566a63;
-  --text-muted: #7c8f88;
-  --brand: #12a389;
-  --brand-strong: #0c7a67;
-  --brand-soft: #e3f6f1;
-  --accent: #3b82f6;
-  --shadow: 0 1px 2px rgba(16, 33, 29, 0.04), 0 12px 32px rgba(16, 33, 29, 0.06);
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --text-soft: #475569;
+  --text-muted: #64748b;
+  --brand: #4f46e5;
+  --brand-strong: #4338ca;
+  --brand-ink: #4338ca; /* brand colour for text */
+  --brand-soft: #eef2ff;
+  --accent: #0ea5e9;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px rgba(15, 23, 42, 0.06);
   --radius: 16px;
   --maxw: 1080px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0c1210;
-    --bg-soft: #111b17;
-    --bg-card: #131f1a;
-    --border: #223029;
-    --text: #eaf2ee;
-    --text-soft: #a9bcb4;
-    --text-muted: #7f938b;
-    --brand: #2fd0af;
-    --brand-strong: #22b394;
-    --brand-soft: #14322a;
-    --accent: #60a5fa;
+    --bg: #0f172a;
+    --bg-soft: #131c33;
+    --bg-card: #1e293b;
+    --border: #334155;
+    --text: #f1f5f9;
+    --text-soft: #cbd5e1;
+    --text-muted: #94a3b8;
+    --brand: #818cf8;
+    --brand-strong: #4f46e5;
+    --brand-ink: #a5b4fc;
+    --brand-soft: #1e1b4b;
+    --accent: #38bdf8;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 12px 32px rgba(0, 0, 0, 0.45);
   }
 }
@@ -51,7 +54,7 @@ body {
 }
 
 a {
-  color: var(--brand-strong);
+  color: var(--brand-ink);
   text-decoration: none;
 }
 a:hover {
@@ -140,6 +143,12 @@ a:hover {
   background: var(--brand);
   color: #fff;
 }
+@media (prefers-color-scheme: dark) {
+  /* Deeper indigo keeps white button text readable on dark backgrounds. */
+  .btn-primary {
+    background: var(--brand-strong);
+  }
+}
 .btn-primary:hover {
   background: var(--brand-strong);
 }
@@ -174,7 +183,7 @@ a:hover {
   padding: 6px 14px;
   border-radius: 999px;
   background: var(--brand-soft);
-  color: var(--brand-strong);
+  color: var(--brand-ink);
   font-weight: 600;
   font-size: 13px;
   border: 1px solid color-mix(in srgb, var(--brand) 25%, transparent);
@@ -232,7 +241,7 @@ a:hover {
   letter-spacing: 0.08em;
   font-size: 13px;
   font-weight: 700;
-  color: var(--brand-strong);
+  color: var(--brand-ink);
 }
 .section-head h2 {
   font-size: clamp(26px, 3.4vw, 36px);

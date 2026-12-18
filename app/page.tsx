@@ -48,7 +48,7 @@ export default function HomePage() {
             <span className="eyebrow">Features</span>
             <h2>Everything you need to work well</h2>
             <p>
-              Turn on the reminders you care about and set your own intervals.
+              Turn on the reminders you care about and set your own intervals.{" "}
               {site.extensionName} does the rest — quietly.
             </p>
           </div>
