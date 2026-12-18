@@ -1,0 +1,7 @@
+# Normalize line endings: store text as LF in the repo, check out native.
+* text=auto eol=lf
+
+# Treat these as binary (never touch line endings, never diff as text).
+*.png binary
+*.zip binary
+*.ico binary

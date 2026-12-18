@@ -1,0 +1,28 @@
+{
+  "name": "breaknudge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BreakNudge — a Chrome extension that nudges developers to rest their eyes, stretch, and hydrate, with idle-aware breaks tied to your coding rhythm.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "icons": "python scripts/generate-icons.py",
+    "zip": "node scripts/package.mjs"
+  },
+  "keywords": [
+    "chrome-extension",
+    "manifest-v3",
+    "developer-wellness",
+    "break-reminder",
+    "20-20-20"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.13.0",
+    "globals": "^15.11.0",
+    "prettier": "^3.3.3"
+  }
+}

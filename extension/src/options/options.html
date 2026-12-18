@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BreakNudge — Settings</title>
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <div class="page__brand">
+          <img src="../assets/icons/icon-48.png" alt="" width="32" height="32" />
+          <div>
+            <h1>BreakNudge</h1>
+            <p>Breaks timed to your coding rhythm.</p>
+          </div>
+        </div>
+        <span id="saved-indicator" class="saved" aria-live="polite"></span>
+      </header>
+
+      <main id="view" class="view"><!-- rendered by options.js --></main>
+
+      <footer class="page__footer">
+        <span id="version"></span>
+      </footer>
+    </div>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>

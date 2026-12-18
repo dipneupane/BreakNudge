@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BreakNudge — Report</title>
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page__header">
+        <div class="page__brand">
+          <img src="../assets/icons/icon-48.png" alt="" width="32" height="32" />
+          <div>
+            <h1>Your break report</h1>
+            <p>Sit time and breaks over the last few days.</p>
+          </div>
+        </div>
+        <div class="range" id="range" role="group" aria-label="Report range"></div>
+      </header>
+
+      <main id="app" class="app" aria-live="polite"><!-- rendered by dashboard.js --></main>
+
+      <footer class="page__footer">
+        <button id="open-options" class="btn btn--ghost" type="button">Settings</button>
+        <span id="version"></span>
+      </footer>
+    </div>
+
+    <script type="module" src="dashboard.js"></script>
+  </body>
+</html>

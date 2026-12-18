@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Time for a break — BreakNudge</title>
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="break.css" />
+  </head>
+  <body>
+    <main class="break">
+      <div class="break__emoji" id="emoji" aria-hidden="true">👀</div>
+      <h1 class="break__title" id="title">Rest your eyes</h1>
+      <p class="break__subtitle" id="subtitle"></p>
+
+      <div class="ring" role="timer" aria-live="off">
+        <svg viewBox="0 0 120 120" width="150" height="150">
+          <circle class="ring__track" cx="60" cy="60" r="52" />
+          <circle class="ring__progress" id="ring-progress" cx="60" cy="60" r="52" />
+        </svg>
+        <span class="ring__value" id="countdown">20</span>
+      </div>
+
+      <ul class="steps" id="steps"></ul>
+
+      <div class="break__actions">
+        <button id="done" class="btn btn--primary" type="button" hidden>Back to work</button>
+        <div class="break__defer">
+          <button id="snooze" class="btn" type="button">Snooze 5 min</button>
+          <button id="skip" class="btn btn--ghost" type="button">Skip this one</button>
+        </div>
+      </div>
+    </main>
+
+    <script type="module" src="break.js"></script>
+  </body>
+</html>

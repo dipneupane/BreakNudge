@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BreakNudge</title>
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="popup">
+      <header class="popup__header">
+        <div class="popup__brand">
+          <img src="../assets/icons/icon-48.png" alt="" width="24" height="24" />
+          <span>BreakNudge</span>
+        </div>
+        <button id="pause-toggle" class="btn btn--ghost" type="button">Pause</button>
+      </header>
+
+      <section class="next-break" aria-live="polite">
+        <span class="next-break__label">Next break</span>
+        <strong id="next-break-value" class="next-break__value">—</strong>
+      </section>
+
+      <section id="pomodoro" class="pomo" hidden>
+        <div class="pomo__head">
+          <span id="pomo-phase" class="pomo__phase">Pomodoro</span>
+          <span id="pomo-count" class="pomo__count"></span>
+        </div>
+        <div id="pomo-time" class="pomo__time" hidden>25:00</div>
+        <div class="pomo__actions">
+          <button id="pomo-primary" class="btn btn--primary" type="button">Start focus</button>
+          <button id="pomo-secondary" class="btn btn--ghost" type="button" hidden></button>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat">
+          <span id="sit-time" class="stat__value">0m</span>
+          <span class="stat__label">Sit time today</span>
+        </div>
+        <div class="stat">
+          <span id="breaks-taken" class="stat__value">0</span>
+          <span class="stat__label">Breaks taken</span>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="take-break" class="btn btn--primary" type="button">Take a break now</button>
+        <div class="actions__row">
+          <button id="open-dashboard" class="btn" type="button">View report</button>
+          <button id="open-options" class="btn" type="button">Settings</button>
+        </div>
+      </section>
+
+      <p id="status-note" class="status-note"></p>
+    </div>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

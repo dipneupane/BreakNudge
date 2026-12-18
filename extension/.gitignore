@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build / packaging output
+dist/
+*.zip
+
+# Editor / OS cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
